@@ -5,7 +5,8 @@
 
 ## 机器人相关项目
 
-https://github.com/AstrBotDevs/AstrBot（https://github.com/AstrBotDevs/AstrBot-desktop/blob/main/README_zh.md）
+https://github.com/AstrBotDevs/AstrBot
+（https://github.com/AstrBotDevs/AstrBot-desktop/blob/main/README_zh.md）
 
 https://github.com/TimeRainStarSky/Yunzai
 
